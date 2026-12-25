@@ -50,4 +50,3 @@ flowchart LR
 ## 🚧 Status
 
 The platform is in active development. Repositories will be published here as they're ready.
-
